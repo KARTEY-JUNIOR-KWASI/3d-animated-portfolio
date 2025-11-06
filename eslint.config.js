@@ -31,6 +31,7 @@ export default [
       "no-unused-vars": "warn",
       "react/prop-types": "off",
       "react/jsx-no-target-blank": "off",
+      "react/no-unknown-property": ["error", { ignore: ["intensity", "position", "metalness", "roughness", "emissive", "emissiveIntensity"] }],
       "react-refresh/only-export-components": [
         "warn",
         { allowConstantExport: true },
